@@ -1,0 +1,121 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+
+}
+
+.links-header {
+    font-size: 18px;
+}
+
+.header {
+  height: 60px;
+  background: #1f2937;
+  color: white;
+  padding: 16px 40px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 16px
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+a:hover {
+    color: rgb(158, 158, 158);
+}
+
+.inicio {
+    background-color: #1f2937;
+    display: flex;
+    height: 400px;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 200px;
+    flex-wrap: wrap;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.inicio h2 {
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.inicio p {
+    font-size: 18px;
+    font-weight: 300;
+}
+
+
+.inicio button {
+    background-color: #3882f6;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    color: white;
+    cursor: pointer; /* Remove a borda de foco ao clicar */
+    font-weight: bold;
+}
+
+.inicio button:hover {
+    background-color: rgb(151, 151, 151);
+    color: rgb(255, 255, 255);
+}
+
+.inicio a:hover {
+    color: rgb(255, 255, 255);
+}
+
+
+
+.footer {
+  background-color: #1f2937;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  padding: 16px;
+}
+
+
+/*
+// <weight>: Use a value from 100 to 900
+// <uniquifier>: Use a unique and descriptive class name
+
+ .roboto-<uniquifier> {
+  
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+*/
