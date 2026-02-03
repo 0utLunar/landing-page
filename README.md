@@ -1,6 +1,6 @@
 # Landing Page – The Odin Project
 
-Este é o meu projeto da seção **Foundations** do *The Odin Project*, onde eu recriei uma página de destino (*landing page*) usando apenas HTML e CSS seguindo o design-base fornecido pelo curso. :contentReference[oaicite:1]{index=1}
+Este é o meu projeto da seção **Foundations** do *The Odin Project*, onde eu recriei uma página de destino (*landing page*) usando apenas HTML e CSS seguindo o design-base fornecido pelo curso.
 
 ---
 
@@ -35,7 +35,7 @@ Este projeto inclui:
 - Conteúdo próprio substituindo texto placeholder
 - Fácil leitura e navegação
 
-> *Importante:* de acordo com os requisitos do curso, o projeto não precisava ser responsivo por padrão, ainda que eu tenha adicionado melhorias de responsividade como aprimoramento próprio. :contentReference[oaicite:3]{index=3}
+> *Importante:* de acordo com os requisitos do curso, o projeto não precisava ser responsivo por padrão, ainda que eu tenha adicionado melhorias de responsividade como aprimoramento próprio.
 
 ---
 
