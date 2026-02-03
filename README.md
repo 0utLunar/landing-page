@@ -6,7 +6,7 @@ Este é o meu projeto da seção **Foundations** do *The Odin Project*, onde eu 
 
 ## 📌 Sobre o Projeto
 
-O objetivo deste projeto é aplicar os conhecimentos de HTML e CSS que aprendi até agora, especialmente sobre **box model**, **layout com Flexbox** e organização de conteúdo. O foco principal é estruturar uma página parecida com o modelo fornecido, sem necessidade de ser perfeitamente **pixel-a-pixel** com o design original. :contentReference[oaicite:2]{index=2}
+O objetivo deste projeto é aplicar os conhecimentos de HTML e CSS que aprendi até agora, especialmente sobre **box model**, **layout com Flexbox** e organização de conteúdo. O foco principal é estruturar uma página parecida com o modelo fornecido, sem necessidade de ser perfeitamente **pixel-a-pixel** com o design original.
 
 Este projeto inclui:
 - Cabeçalho com navegação
@@ -79,4 +79,4 @@ Se quiser hospedar seu projeto para mostrar no portfólio, pode usar **GitHub Pa
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT — sinta-se livre para usar, modificar e compartilhar.# landing-page
+Este projeto está sob a licença MIT — sinta-se livre para usar, modificar e compartilhar.
