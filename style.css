@@ -2,7 +2,8 @@ body {
     padding: 0;
     margin: 0;
     font-family: "Roboto", sans-serif;
-    
+    display: flex;
+    flex-direction: column;
 }
 
 .logo {
@@ -16,7 +17,7 @@ body {
 }
 
 .header {
-  height: 60px;
+  height: 40px;
   background: #1f2937;
   color: white;
   padding: 16px 40px;
@@ -46,13 +47,24 @@ a:hover {
 .inicio {
     background-color: #1f2937;
     display: flex;
-    height: 400px;
+    min-height: 400px;
+    height: auto;
     padding: 50px;
     justify-content: center;
     align-items: center;
     color: white;
     gap: 200px;
     flex-wrap: wrap;
+}
+
+.foto-inicio {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.inicio img  {
+    border-radius: 50%;
 }
 
 .inicio h1 {
@@ -94,6 +106,129 @@ a:hover {
 
 
 
+.info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.info h1 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    flex-wrap: wrap;
+}
+
+.conteudo-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.coluna-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.coluna-info img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border-style: solid ;
+    border-width: 4px;
+    border-color: #3882f6;
+}
+
+.info-texto {
+  font-size: 18px;
+  color: rgb(78, 78, 78);
+  max-width: 250px; 
+  text-align: center;
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.sobremim {
+    background-color: #e5e7eb;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.sobremim h2 {
+    font-weight: 300;
+    font-size: 32px;
+    font-style: italic;
+    text-align: justify;
+}
+
+.sobremim h3 {
+    align-self: self-end;
+}
+
+.contato {
+    align-self: center;
+    margin: 80px;
+    background-color: #3882f6;
+    width: 800px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.contato-container {
+    display: flex;
+    padding: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.contato-container button {
+    background-color: #3882f6;
+    border: 2px solid white;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    outline: none;
+    color: white;
+    cursor: pointer; /* Remove a borda de foco ao clicar */
+    font-weight: bold;
+}
+
+.contato-container button:hover {
+    background-color: rgb(151, 151, 151);
+    color: rgb(255, 255, 255);
+}
+
+.contato-container a:hover {
+    color: rgb(255, 255, 255);
+}
+.contato-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+}
+
+.contato-texto h2 {
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+}
+
+.contato-texto h3 {
+    padding: 0;
+    margin: 0;
+    font-size: 15px;
+}
+
 .footer {
   background-color: #1f2937;
   color: white;
@@ -103,7 +238,6 @@ a:hover {
   font-size: 18px;
   padding: 16px;
 }
-
 
 /*
 // <weight>: Use a value from 100 to 900
