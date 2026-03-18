@@ -65,18 +65,3 @@ Além do que era pedido, implementei:
 - Melhor legibilidade do conteúdo
 
 ---
-
-## 📌 Dicas
-
-Se quiser hospedar seu projeto para mostrar no portfólio, pode usar **GitHub Pages**:
-1. Vá até o repositório no GitHub.
-2. Abra *Settings → Pages*.
-3. Mude o branch para `main` (ou `master`) e salve.
-4. Em alguns minutos sua página estará online em:  
-   `https://seunome.github.io/nome-do-repositorio`
-
----
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT — sinta-se livre para usar, modificar e compartilhar.
